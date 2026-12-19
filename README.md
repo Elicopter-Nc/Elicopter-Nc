@@ -1,16 +1,16 @@
 <div align="center">
 
-<a href="https://github.com/Elicopter-Nc"><img src="assets/passeport.svg?v=cd90a830" width="100%" alt="Eli · Full-stack dev : carte posée sur un bureau, avec avatar, date d'arrivée sur GitHub, stars, commits et followers, et un téléphone qui affiche mes derniers commits" /></a>
+<a href="https://github.com/Elicopter-Nc"><img src="assets/passeport.svg?v=a108a4f1" width="100%" alt="Eli · Full-stack dev : carte posée sur un bureau, avec avatar, date d'arrivée sur GitHub, stars, commits et followers, et un téléphone qui affiche mes derniers commits" /></a>
 
-<img src="assets/stack.svg?v=d856c81e" width="100%" alt="Langages : HTML, CSS, JavaScript, TypeScript, Python, PHP, C. Bases de données : MySQL, PostgreSQL. Frameworks et librairies : React, Angular, Node.js, Vite, Electron, Spring Boot. Outils et OS : Git, VS Code, Docker, Ubuntu." />
+<img src="assets/stack.svg?v=4e690fec" width="100%" alt="Langages : HTML, CSS, JavaScript, TypeScript, Python, PHP, C. Bases de données : MySQL, PostgreSQL. Frameworks et librairies : React, Angular, Node.js, Vite, Electron, Spring Boot. Outils et OS : Git, VS Code, Docker, Ubuntu." />
 
 <!-- dossier:start -->
-<a href="https://github.com/Elicopter-Nc?tab=repositories"><img src="assets/dossier-00.svg?v=56b1961c" width="3.333%" align="top" alt="Dossier Repos" /></a><a href="https://github.com/Elicopter-Nc/Focus"><img src="assets/dossier-01.svg?v=a309648d" width="11.000%" align="top" alt="Onglet du repo Focus : ouvrir le repo" /></a><a href="https://github.com/Elicopter-Nc/kairos"><img src="assets/dossier-02.svg?v=3fb10c33" width="11.000%" align="top" alt="Onglet du repo kairos : ouvrir le repo" /></a><a href="https://github.com/Elicopter-Nc/portfolio"><img src="assets/dossier-03.svg?v=e718637c" width="11.000%" align="top" alt="Onglet du repo portfolio : ouvrir le repo" /></a><a href="https://github.com/Elicopter-Nc?tab=repositories"><img src="assets/dossier-04.svg?v=47e24932" width="63.617%" align="top" alt="Repos épinglés : voir tous mes repos" /></a>
-<a href="https://github.com/Elicopter-Nc?tab=repositories"><img src="assets/repos.svg?v=a6c45f25" width="100%" align="top" alt="Dossier de mes repos épinglés" /></a>
+<a href="https://github.com/Elicopter-Nc?tab=repositories"><img src="assets/dossier-00.svg?v=56b1961c" width="3.333%" align="top" alt="Dossier Repos" /></a><a href="https://github.com/Elicopter-Nc/Focus"><img src="assets/dossier-01.svg?v=5fea752f" width="11.000%" align="top" alt="Onglet du repo Focus : ouvrir le repo" /></a><a href="https://github.com/Elicopter-Nc/kairos"><img src="assets/dossier-02.svg?v=33bcb298" width="11.000%" align="top" alt="Onglet du repo kairos : ouvrir le repo" /></a><a href="https://github.com/Elicopter-Nc/portfolio"><img src="assets/dossier-03.svg?v=a86da173" width="11.000%" align="top" alt="Onglet du repo portfolio : ouvrir le repo" /></a><a href="https://github.com/Elicopter-Nc?tab=repositories"><img src="assets/dossier-04.svg?v=7d574663" width="63.617%" align="top" alt="Repos épinglés : voir tous mes repos" /></a>
+<a href="https://github.com/Elicopter-Nc?tab=repositories"><img src="assets/repos.svg?v=6b159e37" width="100%" align="top" alt="Dossier de mes repos épinglés" /></a>
 <!-- dossier:end -->
 
-<img src="assets/stats.svg?v=7f59d0df" width="100%" alt="Calendrier de mes contributions du mois, compteurs de commits, stars et repos, et langages les plus utilisés" />
+<img src="assets/stats.svg?v=e6ae5d8f" width="100%" alt="Calendrier de mes contributions du mois, compteurs de commits, stars et repos, et langages les plus utilisés" />
 
-<a href="https://elicopter-nc.github.io/portfolio/"><img src="assets/contact-portfolio.svg?v=4575284a" height="60" alt="Mon portfolio" /></a>
+<a href="https://elicopter-nc.github.io/portfolio/"><img src="assets/contact-portfolio.svg?v=448e2027" height="60" alt="Mon portfolio" /></a>
 
 </div>
